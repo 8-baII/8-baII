@@ -3,7 +3,7 @@
 
 <details>
     <summary>me</summary>
-    hey im 8 ball or hotdog he/him genderfluid? bisexual im a minor i got a mild case of npd and paranoia dont be vague with me thx im EXTREMELY funny i don't tolerate cowards im a hypocrite i hold crazy grudges i make insensitive jokes im not afraid to mention names yeah i love all my friends and ex friends and exes and people in my fl xx i hate typology dni if u make labels being slapped onto complicated human emotions ur whole personality (unless friends... js don't mention around me ;-;)
+    hey im 8 ball or hotdog he/him genderfluid? bisexual im a minor i got a mild case of npd and paranoia dont be vague with me thx im EXTREMELY funny i don't tolerate cowards im a hypocrite i hold crazy grudges i make insensitive jokes im not afraid to mention names yeah i love all my friends and ex friends and exes and people in my fl xx i hate typology dni if u make pseudoscience labels being slapped onto complicated human emotions ur whole personality (unless friends... js don't mention around me ;-;) 
 </details>
 
 <details>
