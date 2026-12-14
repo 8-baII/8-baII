@@ -3,5 +3,8 @@
 
 my Fauking alts i- [selfcest](https://GitHub.com/seIfcest) [tate-mcrae](https://GitHub.com/tate-mcrae) [superintendent-rex](https://GitHub.com/superintendent-rex)
 
-
+<details>
+    <summary>Click me</summary>
+    This is the hidden content that appears when the dropdown opens.
+</details>
 
