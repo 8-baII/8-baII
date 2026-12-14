@@ -3,6 +3,6 @@
 
 <details>
     <summary>alts</summary>
-    [selfcest](https://GitHub.com/seIfcest) [tate-mcrae](https://GitHub.com/tate-mcrae) [superintendent-rex](https://GitHub.com/superintendent-rex)
+    [@selfcest](https://GitHub.com/seIfcest) [@tate-mcrae](https://GitHub.com/tate-mcrae) [@superintendent-rex](https://GitHub.com/superintendent-rex)
 </details>
 
