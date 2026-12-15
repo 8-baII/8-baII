@@ -8,6 +8,6 @@
 </details>
 
 <details>
-    <summary>alts</summary>
-    selfcest tate-mcrae superintendent-rex
+    <summary>friends</summary>
+    lol
 </details>
