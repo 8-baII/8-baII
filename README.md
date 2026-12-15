@@ -4,7 +4,7 @@
 
 <details>
     <summary>me</summary>
-    hey im 8 ball or hotdog or eva or trash panda or bernkastel or roi he/him genderfluid? bisexual im a minor i got a mild case of npd and paranoia dont be vague with me thx im EXTREMELY funny i don't tolerate cowards im a hypocrite i hold crazy grudges i make insensitive jokes im not afraid to mention names yeah i love all my friends and ex friends and exes and people in my fl xx i hate typology dni if u make pseudoscience labels being slapped onto complicated human emotions ur whole personality (unless friends... js don't mention around me ;-;) 
+    hey im 8 ball or hotdog or eva or trash panda or bernkastel or roi he/him genderfluid? bisexual im a minor i got a mild case of npd and paranoia dont be vague with me thx im EXTREMELY funny i don't tolerate cowards im a hypocrite i hold crazy grudges i make insensitive jokes im not afraid to mention names yeah i love all my friends and ex friends and exes and people in my fl xx i hate typology dni if u make pseudoscience labels being slapped onto complicated human emotions ur whole personality (unless friends... js don't mention around me ;-;) umm anyway im sx(so)468 4w3 ty dottie⁠♡
 </details>
 
 <details>
