@@ -9,6 +9,9 @@
 
 <details>
     <summary>friends</summary>
+    <img width="753" height="1334" alt="1000214487" src="https://github.com/user-attachments/assets/18187f24-0238-4d91-974a-fd15c63858da" />
+<img width="756" height="129" alt="1000214485" src="https://github.com/user-attachments/assets/ef8c3a2e-4032-4ffc-9bbe-ebd072ce543f" />
+<img width="991" height="1127" alt="1000214483" src="https://github.com/user-attachments/assets/fef2821a-111e-4e9e-b34f-1e28e83f1a73" />
     <img width="1550" height="143" alt="1000214005" src="https://github.com/user-attachments/assets/384beeab-1f36-4d01-97dd-0e93dc00358b" />
     <img width="1720" height="337" alt="1000213973" src="https://github.com/user-attachments/assets/f5d37a92-dfdb-4ed9-9631-d1f77c31e726" />
     <img width="949" height="269" alt="1000198588" src="https://github.com/user-attachments/assets/c1134af2-4b3b-4b0d-a26a-b2868337677e" />
