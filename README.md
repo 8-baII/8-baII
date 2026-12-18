@@ -9,6 +9,11 @@
 
 <details>
     <summary>friends</summary>
+    <img width="2407" height="1324" alt="1000214827" src="https://github.com/user-attachments/assets/5be8411d-0208-470f-b13f-c6e4db7b3d52" />
+<img width="1655" height="278" alt="1000214819" src="https://github.com/user-attachments/assets/87c1cf3c-d2de-4a71-ad75-b9ac42f786fd" />
+<img width="861" height="136" alt="1000214817" src="https://github.com/user-attachments/assets/9b8b1c7f-debd-4c5b-8b02-b7987f800e00" />
+<img width="1048" height="1220" alt="1000214859" src="https://github.com/user-attachments/assets/38fbbb47-7388-47d9-a90d-c9e3f80f3cd0" />
+<img width="582" height="117" alt="1000214832" src="https://github.com/user-attachments/assets/36594dae-2b6c-4748-953b-cdc011e45607" />
     <img width="753" height="1334" alt="1000214487" src="https://github.com/user-attachments/assets/18187f24-0238-4d91-974a-fd15c63858da" />
 <img width="756" height="129" alt="1000214485" src="https://github.com/user-attachments/assets/ef8c3a2e-4032-4ffc-9bbe-ebd072ce543f" />
 <img width="991" height="1127" alt="1000214483" src="https://github.com/user-attachments/assets/fef2821a-111e-4e9e-b34f-1e28e83f1a73" />
